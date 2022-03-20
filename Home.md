@@ -1,5 +1,17 @@
-Welcome to the XXL Editor wiki!
+# Welcome to the XXL Editor wiki!
 
 XXL Editor is a program for viewing and editing level files from the Asterix XXL series.
 
 This wiki is for guides, tutorials, and maybe also development plans.
+
+For a guide on how to use the editor, check the [Quick start](Quick-start.md) page.
+
+Want to make a custom character mod? See [Character Import Guide](Character-Import-Guide.md).
+
+## Discord servers
+
+Need help with modding? Or you just want to talk about XXL games in general? Then don't be afraid to join the following awesome servers :smiley:
+
+- [XXL Wiki + Modding server](https://discord.gg/eRWZzqRqDG)
+
+- [Asterix Gaming Guild](https://discord.gg/WSUMbXPwBq)
