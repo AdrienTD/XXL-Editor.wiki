@@ -19,14 +19,16 @@ This guide will show one way for replacing characters in XXL1 with custom models
 1. Open Blender, (delete default cube).
 2. Import the DFF previously saved (character you want to replace, e.g. Asterix). Once imported, you should see the model and its armature that is parented to the model, as seen below:
 ![](images/bl-imported.png)
-3. Seperate Asterix's armature from the geometry. You can do this by:
-   * In the Outlier area, hold Shift and drag the armature outside of the model's subtree.
+3. Separate Asterix's armature from the geometry. You can do this by:
+   * In the Outliner area, hold Shift and drag the armature outside of the model's subtree.
    * In the 3D view, select the armature, right-click, click Parent > Clear Parent.
 
    It should look like this:
    ![](images/bl-unparented.png)
 4. Import the character you want replace with.
 5. Place the new character onto Asterix, scale/rotate it and verify that the proportions match.
+
+   Be sure that any transformation you apply on the new character must be applied to its mesh! (use Ctrl+A and apply all transformations)
 6. Move/hide/delete Asterix's model away (and keep his armature)
 7. Now apply Asterix's armature onto the new character's model. Select the new character, hold Shift, select the armature, then press Ctrl+P and in the menu select "With automatic weights".
    
@@ -36,9 +38,9 @@ This guide will show one way for replacing characters in XXL1 with custom models
    
    ![](images/bl-pparented.png)
    
-   But if instead you get a warning like this:
+   But if instead you get an error like this:
    
-   [](images/bl-weightwarning.png)
+   ![Bone Heat Weighting: failed to find solution for one or more bones](images/bl-weightwarning.png)
    
    then your model is not well optimized for the auto weighting algorithm to work. See Appendix for tips on how to optimize your model.
 
@@ -46,13 +48,16 @@ This guide will show one way for replacing characters in XXL1 with custom models
    
    ![](images/bl-cparented.png)
 
-9. Ensure that the armature is still applied to the model: select the model, go to the Modifier tab, click Add Modifier, add a Armature modifer (in the Deform column), then in Object select the armature:
+9. Ensure that the armature is still applied to the model: select the model, go to the Modifier tab, click Add Modifier, add an Armature modifer (in the Deform column), then in Object select the armature:
 
    ![](images/bl-modifiers.png)
 
 10. Test your model if it is rigged: select the model, go to **Pose mode** select the bones and try to move them and see if the model is affected.
 
-11. Be sure only the new character model is selected, then export it to DFF:
+11. Ensure that your model has a vertex color map: select the mesh, go to the Object Data properties tab, expand the Vertex Colors, and click the **+** button to add a new one.
+![](images/bl-addvertexcolormap.png)
+
+12. Be sure only the new character model is selected, then export it to DFF:
     * Go to File > Export > DragonFF DFF
     * Be sure **Only Selected** checkbox is enabled if you want to only export the selected model.
     * Be sure that the DFF version is set to **GTA SA (v3.6.0.3)**.
@@ -61,10 +66,9 @@ This guide will show one way for replacing characters in XXL1 with custom models
 ### Part C - Importing new DFF
 1. Go back to the XXL Editor and load a level
 2. Select Asterix's model, and in the Scene graph window, click **Import geometry from DFF**.
-3. Open your DFF file.
-4. Now you should see your model! (but with no textures yet)
-5. In the Scene graph window you should see a list of texture names that your new model uses, and which need to be imported. Click the Window menu, open the **Textures window**, then click **Insert** and insert every texture used by your model.
-6. Save the level and test it!
+3. Open your DFF file, and now you should see your model! (but with no textures yet)
+4. In the Scene graph window you should see a list of texture names that your new model uses, and which need to be imported. Click the Window menu, open the **Textures window**, then click **Insert** and insert every texture used by your model.
+5. Save the level and test it!
 
 ## Model optimization tips
 
