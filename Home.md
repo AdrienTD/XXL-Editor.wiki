@@ -12,6 +12,6 @@ Want to make a custom character mod? See [Character Import Guide](Character-Impo
 
 Need help with modding? Or you just want to talk about XXL games in general? Then don't be afraid to join the following awesome servers :smiley:
 
-- [XXL Wiki + Modding server](https://discord.gg/eRWZzqRqDG) (focused on modding XXL and managing the Asterix & Obelox Games Wikia)
+- [XXL Wiki + Modding server](https://discord.gg/eRWZzqRqDG) (focused on modding XXL and managing the Asterix & Obelix Games Wiki)
 
-- [Asterix Gaming Guild](https://discord.gg/WSUMbXPwBq) (general Asterix games server)
+- [Asterix Gaming Guild](https://discord.gg/WSUMbXPwBq) (general Asterix games server, formerly The XXL Arena)
