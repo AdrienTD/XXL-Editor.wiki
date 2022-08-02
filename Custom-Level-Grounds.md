@@ -112,17 +112,17 @@ Finally, it is time to import the grounds. Here we will try to add the grounds i
 1. Open the editor and load a level (Greece).
 2. Open the **Level properties** window, then click the **Add sector** button. This will add a new sector to the level.
 3. Open the **Grounds** window.
-4. On the left side, you should see a new sector that is empty. Click its **Import** button and open the OBJ file.
+4. On the left side, you should see a new sector that is empty (Sector 7 in case of Greece). Click its **Import** button and open the OBJ file.
 5. At the top of the **Grounds** window, click the **Make Scene geometry from Grounds** button. This will create a rendered scene geometry out of the imported Grounds,
 letting you see the Grounds in-game (as normally they are invisible). So you can test and see your custom sector before you start making a rendered model of your sector.
 
 We will also change the spawning positions of the heroes so that the level will start in your new sector:
 
-5. Open the **Level properties** window.
-6. Open the **Level Start** header.
-7. Click somewhere in your sector's geometry/grounds to set the cursor there, then click the **"Teleport heroes to cursor and update start positions"** button. You should now see Asterix, Obelix and Dogmatix at the cursor.
-8. Set the **Initial sector** value to the new sector you created. In the case of Greece, a new sector would be sector number 7.
-9. Test the level!
+6. Open the **Level properties** window.
+7. Open the **Level Start** header.
+8. Click somewhere in your sector's geometry/grounds to set the cursor there, then click the **"Teleport heroes to cursor and update start positions"** button. You should now see Asterix, Obelix and Dogmatix at the cursor.
+9. Set the **Initial sector** value to the new sector you created. In the case of Greece, a new sector would be sector number 7.
+10. Save and test the level!
 
 
 Notes:
@@ -133,3 +133,4 @@ Notes:
  - When importing, the editor will replace grounds that have the same names as the objects exported in the OBJ file. This way, you can for example make a single change to an object in the OBJ, and as long as the name remains the same, it will replace the Ground while keeping the behavior flags the same as before.
  - Prefer few big triangles over too many small triangles if possible.
  - Once you're satisfied with the Grounds, the last thing would be to make a rendered model of your sector. You can do it with your favorite 3D modelling software and a plugin to export the model as Renderware DFF format (for Blender you have the DragonFF plugin). Then you import it by selection the new sector's root scene node in the **Scene graph** window and click the **Import DFF** button.
+ - You might notice that the AI-controlled heroes (Obelix, Dogmatix) might not follow the leader (Asterix). This is because there are no pathfinding grids at the new sector. You can quickly add a new pathfinding grid in the **Pathfinding** window and position it such that it covers the new sector.

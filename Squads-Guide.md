@@ -27,7 +27,7 @@ Now let's try to add an enemy to the squad:
 7. Click the **Add spot** button at the bottom. This will add a new enemy position in the squad. You will see a red wired square at the sword.
 8. Now select the **Pools** tab.
 9. Click the **Add** button. A menu appears letting you choose from which pool of enemies you want to take enemies. Each enemy pool corresponds to a type of enemy (simple roman, centurion, lion, pirate, turtle, ...). Once added, you will see that the red square now will hold an enemy inside.
-10. Test the level, and see your new enemy alive!
+10. Save then test the level, and see your new enemy alive!
 
 Demo: 
 [![](images/SquadCreation2.gif)](images/SquadCreation2.gif)
@@ -44,7 +44,7 @@ Of course one enemy is boring. If you need more:
 
  Also it is possible to use multiple pools in a squad (e.g. you can have a normal Roman and a Centurion in the same squad).
   - Simply add new pools with the **Add** button in the **Pools** tab.
-  - You can specify for every enemy position from which pool it should spawn the enemy. For this, in the **Choreography** tab at the bottom, just set the **Enemy pool** values (0 is the first pool, 1 is second, ..., and -1 is any pool).
+  - You can specify for every enemy position from which pool it should spawn the enemy. For this, in the **Choreography** tab, in the enemy positions list at the bottom, just set the **Enemy pool** values (0 is the first pool, 1 is second, ..., and -1 is any pool).
   - The enemy positions are rendered red if the Enemy pool index is -1, otherwise it will be white.
 
 ## Enemy stats
@@ -61,3 +61,4 @@ It is possible to set per squad and per pool the stats of the enemies (health, d
   * select your new squad,
   * select the new pool,
   * click the **Paste** button.
+- Use the **Import/Export** buttons to load/save the stats in a file. This allows you to exchange stats between levels.
