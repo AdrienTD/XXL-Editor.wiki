@@ -1,7 +1,5 @@
 # Quick start
 
-WIP
-
 ## Setup
 1. Download the latest version from https://github.com/AdrienTD/XXL-Editor/releases (the xec-v***.zip file)
 2. Extract the zip (to a new empty folder)
@@ -32,10 +30,24 @@ Use the arrow keys or WASD keys to move the camera.
 
 Hold the right mouse button or Numpad0 key and move the mouse to rotate the camera.
 
-### Window menu
-Clicking **Window** at the top of the editor's window will reveal a list of windows that the editor provides. Clicking one of them will open the window.
+### Selection
 
-![](images/xec-windowmenu.png)
+Click an object in the camera view to select it.
+
+The selection also is marked with a gizmo:
+
+![Gizmo](images/Gizmo.png)
+
+Drag the arrows with the mouse to move the object.
+Hold **Ctrl** to rotate.
+Hold **Shift** to scale.
+You can also change the mode using the **Move/Rotate/Scale** radio buttons in the **Main** window.
+
+Information about the selection is also displayed in the **Main** window.
+
+![Selection](images/Selection.png)
+
+Clicking the **Details** button will open the selection's corresponding window to manipulate it. For example, selecting a Wooden Crate and clicking the **Details** button will open the **Beacons** window where you can change the content of the selected crate.
 
 ### Main window
 The Main window is the first window opened by default. Here you can:
@@ -43,5 +55,9 @@ The Main window is the first window opened by default. Here you can:
 - Save the level: clicking **Save** will save the level so that you can play in the game.
 - Test the level: if a path to the GameModule is provided in the Project settings, the **Test** button appears. Clicking it will launch the game and automatically load the level indicated in the **Level number** field. (Note that there's a bug where it won't load the level automatically, in this case click the Test button again.)
 - Camera settings allow you to change position, orientation, movement speed, depth range, Orthographic mode, Top-down view.
+- Information about the selection.
 - The **Show sector** field allows you to set which sector to render. -1 will render all sectors. The common sector (loading tunnels) are always rendered.
 - Set of checkboxes which let you decide which kind of objects you want to show or hide.
+
+### Toolbar
+At the top of the editor is a toolbar with icons. Every icon corresponds to a feature window that the editor provides. Clicking one of them will open the window.
