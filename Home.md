@@ -12,10 +12,8 @@ Want to make a new sector with custom grounds (collisions)? [Custom Level Ground
 
 Want to add new enemy locations? [Squads Guide](Squads-Guide).
 
-## Discord servers
+## Discord server
 
-Need help with modding? Or you just want to talk about XXL games in general? Then don't be afraid to join the following awesome servers :smiley:
+Need help with modding? Or you just want to talk about XXL games in general?
 
-- [XXL Wiki + Modding server](https://discord.gg/eRWZzqRqDG) (focused on modding XXL and managing the Asterix & Obelix Games Wiki)
-
-- [Asterix Gaming Guild](https://discord.gg/WSUMbXPwBq) (general Asterix games server, formerly The XXL Arena)
+Then don't be afraid to join our [XXL Wiki + Modding server](https://discord.gg/eRWZzqRqDG)!
