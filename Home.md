@@ -12,8 +12,3 @@ Want to make a new sector with custom grounds (collisions)? [Custom Level Ground
 
 Want to add new enemy locations? [Squads Guide](Squads-Guide).
 
-## Discord server
-
-Need help with modding? Or you just want to talk about XXL games in general?
-
-Then don't be afraid to join our [XXL Wiki + Modding server](https://discord.gg/eRWZzqRqDG)!
