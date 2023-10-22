@@ -41,3 +41,35 @@ The extensions in the file names depend on the platform:
 | Wii | KRV |
 | Xbox 360 | KXE |
 | PS3 | KP3 |
+
+## GAME file
+
+### XXL1 Format
+```
+numGlobalObjects    uint32_t  4  Number of objects
+gameManagerClassId  uint32_t  4  ID of the class of category 12-Misc, to be used as the game manager class
+For i in [0..numGlobalObjects)
+  clCat             uint32_t  4  Class category
+  clId              uint32_t  4  Class ID
+  nextOff           uint32_t  4  File offset to right after the object serialization
+  <serialization of object of class (clCat,clId)>
+```
+
+### XXL2+ Format
+```
+numGlobalObjects    uint32_t  4  Number of objects
+gameManagerUUID     kuuid    16  UUID of Game Manager object (so that it can be referenced)
+gameManagerClassId  uint32_t  4  ID of the class of category 12-Misc, to instantiate the Game Manager
+Assign s = 0
+While s < numGlobalObjects:
+  clFullID          uint32_t  4  Class Full ID
+  count             uint32_t  4  Number of objects of class [clFullID] to instantiate
+  hasUUID           uint8_t   1  1=objects can be referenced through UUID, 0=objects have no UUID and cannot be referenced
+  If hasUUID=1
+    For i in [0..count)
+      objUUID       kuuid    16  UUID of the object [s+i]
+  Assign s = s + count
+For i in [0..numGlobalObjects)
+  nextOff           uint32_t  4  File offset to right after the object serialization
+  <serialization of object [i]>
+```
