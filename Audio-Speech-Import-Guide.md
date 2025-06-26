@@ -49,5 +49,13 @@ After exporting, you also **HAVE TO** save the Localization files, by clicking t
 
 Then you also save the current level with the **"Save"** button on the Main window.
 
-# Extracting speech audio from Remaster
+# Extracting speech audio from XXL1 Remaster
 
+The XXL1 Romastered game has a few unused speech audio, especially from Sam the spy, and Asterix "bing bing wahoo".
+These could be interesting to be used in mods.
+
+To extract the audio:
+- Install [foobar2000](https://www.foobar2000.org/).
+- Install the [vgmstream decoder](https://www.foobar2000.org/components/view/foo_input_vgmstream) extension for foobar2000.
+- Open foobar2000 and open the file `<Remaster game folder>\XXL1Resources\Audio\Bank\VOICE_*.bank` (any language you want).
+- ....
