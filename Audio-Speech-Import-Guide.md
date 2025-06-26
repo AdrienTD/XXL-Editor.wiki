@@ -18,14 +18,14 @@ You don't need to have everything. However if a WAV file is missing, the speech 
 
 WAV files need to be in one of the following formats:
 - uncompressed PCM 8-bit unsigned
-- compressed PCM 16-bit signed
+- uncompressed PCM 16-bit signed
 - IEEE-754 floating point PCM
 
 Also be sure to have a consistent sample rate. Otherwise, the editor will try to resample all audio to the samplerate of the first line, with a bad quality algorithm.
 
 # Access the Sekens window
 
-The Sekens widnow allows you to modify dialogues, especially used in cutscenes. Then there you can generate the stream files for the dialogues from the WAV files.
+The Sekens window allows you to modify dialogues, especially used in cutscenes. There you can generate the stream files for the dialogues from the WAV files.
 
 It can be accessed by clicking the **"triangle" toolbar button** then **"Sekens"**.
 
@@ -38,6 +38,16 @@ You can see that in the Localized text column, you see "Please open the Localiza
 ![image](https://github.com/user-attachments/assets/8787146d-86d2-4a52-9c2b-3fa7f98bf5f7)
 
 It is important to have the localized text loaded before exporting the streams.
+
+# Update the streams
+
+To convert the WAV files and export the stream files, you just need to click on the **"Update stream files (.RWS)"** button at the top of the Sekens window.
+
+The conversion is done for the selected Sekens and for every language.
+
+After exporting, you also **HAVE TO** save the Localization files, by clicking the **"Save all"** button in the Localization window. This is important, because the LLOC files contain information about the duration of the speech audio, which need to be updated. Otherwise the game may cut the speech line too early.
+
+Then you also save the current level with the **"Save"** button on the Main window.
 
 # Extracting speech audio from Remaster
 
