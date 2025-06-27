@@ -55,7 +55,28 @@ The XXL1 Romastered game has a few unused speech audio, especially from Sam the 
 These could be interesting to be used in mods.
 
 To extract the audio:
-- Install [foobar2000](https://www.foobar2000.org/).
-- Install the [vgmstream decoder](https://www.foobar2000.org/components/view/foo_input_vgmstream) extension for foobar2000.
-- Open foobar2000 and open the file `<Remaster game folder>\XXL1Resources\Audio\Bank\VOICE_*.bank` (any language you want).
-- ....
+1. Install [foobar2000](https://www.foobar2000.org/).
+2. Install the [vgmstream decoder](https://www.foobar2000.org/components/view/foo_input_vgmstream) extension for foobar2000.
+3. Open foobar2000 and open the file `<Remaster game folder>\XXL1Resources\Audio\Bank\VOICE_*.bank` (any language you want).
+
+   You should get a list of sounds similar to this:
+
+   ![image](https://github.com/user-attachments/assets/166d0e90-6894-483f-8287-558f482026d3)
+
+4. Select all the sounds, right-click and choose **Convert** > **...**.
+
+   ![image](https://github.com/user-attachments/assets/34e35e68-d6f4-4382-ba1c-cb049273ed7b)
+
+   The Conversion Setup dialog box appears.
+
+   ![image](https://github.com/user-attachments/assets/4b6ae9b1-8be7-4d78-b21a-b2828b2c6ab5)
+
+5. Click the **Output format** link, and select the **WAV** format.
+
+6. Click the **Destination** link, and select **"Convert each track to an individual file"**, and as the Name format type:  `%stream_name%`
+
+   ![image](https://github.com/user-attachments/assets/00dcabf7-532e-4078-a0e1-b8e26ce39840)
+
+   Verify in the Preview list that each filename shows up as a 4-digit number followed by .wav like in the screenshot above.
+
+7. Finally, click the **Convert** button. After selecting a folder, all speech lines will be converted and saved to this folder.
