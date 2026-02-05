@@ -1,7 +1,5 @@
 # Introduction
 
-WIP
-
 This guide shows how to import custom speech audio streams into the game.
 
 At the moment, only XXL1 PC and XXL2 PC are supported.
@@ -27,11 +25,11 @@ Also be sure to have a consistent sample rate. Otherwise, the editor will try to
 
 The Sekens window allows you to modify dialogues, especially used in cutscenes. There you can generate the stream files for the dialogues from the WAV files.
 
-It can be accessed by clicking the **"triangle" toolbar button** then **"Sekens"**.
+It can be accessed by clicking the **"speech bubble" toolbar button**.
 
 Select a Sekens at the left side of the editor to view it:
 
-![image](https://github.com/user-attachments/assets/cac9eb21-92e0-4de8-9eab-1ef80da6628c)
+<img width="937" height="690" alt="image" src="https://github.com/user-attachments/assets/803d6d74-c9bf-4f38-8a45-8992c7d62141" />
 
 You can see that in the Localized text column, you see "Please open the Localization window first.". This is because the localized text is not loaded by the editor yet. It will load if you open the Localization window:
 
